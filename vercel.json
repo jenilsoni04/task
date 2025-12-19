@@ -1,0 +1,19 @@
+{
+  "version": "3",
+  "builds": [
+    {
+      "src": "app.js",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "index.html"
+    }
+  ],
+  "env": {
+    "DATABASE_URL": "localhost"
+  }
+}
+
